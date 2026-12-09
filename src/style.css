@@ -261,3 +261,20 @@ td { color: #4b5856; }
 .record-footer { display:flex; gap:18px; align-items:center; margin-top:18px; color:#71807c; font-size:9px; }.record-footer span { display:flex; align-items:center; gap:5px; }
 .pipeline-note { display:flex; gap:8px; align-items:center; margin-top:13px; color:#858f8c; font-size:10px; }
 @media(max-width:700px){.stage-row{grid-template-columns:repeat(2,1fr)}.pipeline-controls{align-items:stretch;flex-direction:column}.pipeline-controls label{width:100%}.timeline-row{grid-template-columns:34px minmax(0,1fr) 78px}.timeline-title span{display:none}.record-footer{flex-wrap:wrap;gap:9px}}
+.shared-card-title { display:flex; align-items:center; gap:8px; font-size:15px; font-weight:600; margin-bottom:10px; }
+.shared-card-title svg { color:var(--teal); flex:0 0 auto; }
+.shared-card > p { margin:8px 0; font-size:12px; line-height:1.65; color:#4b5856; }
+.shared-card .shared-engine { font-family:var(--mono); font-size:10px; color:#74807f; background:#f7f9f8; border:1px solid var(--line); border-radius:5px; padding:8px 10px; }
+.shared-stat-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:14px 0 6px; }
+.shared-stat-grid > div { border:1px solid #e1e7e5; border-radius:6px; padding:12px 13px; background:#f9fbfa; }
+.shared-stat-grid span { display:block; color:#7a8584; font-size:10px; margin-bottom:6px; }
+.shared-stat-grid strong { font:18px var(--mono); color:#2d3b3a; }
+.shared-stat-grid strong i { font:10px 'IBM Plex Sans', sans-serif; color:#75817f; font-style:normal; margin-left:2px; }
+.shared-sweep-wrap { max-height:300px; overflow:auto; margin:12px 0; border:1px solid var(--line); border-radius:6px; }
+.shared-sweep-wrap table { font-size:10px; }
+.shared-sweep-wrap th { position:sticky; top:0; z-index:1; }
+.shared-card details { margin-top:10px; }
+.shared-card summary { cursor:pointer; color:#4f7975; font-size:11px; }
+.shared-card a { display:inline-block; margin-top:10px; color:#125d58; font-size:11px; }
+@media(max-width:940px){ .shared-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(max-width:560px){ .shared-stat-grid{grid-template-columns:1fr 1fr;} .shared-stat-grid strong{font-size:15px;} }
